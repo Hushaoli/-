@@ -1,0 +1,223 @@
+{
+  "version": 2,
+  "feedbackEmail": "替换成你的反馈邮箱",
+  "categories": [
+    {
+      "id": "music",
+      "name": "音乐",
+      "items": [
+        {
+          "id": "music001",
+          "name": "示例音乐播放器",
+          "description": "音乐播放、歌单管理。请替换成真实软件介绍。",
+          "keywords": "音乐 播放器 歌单",
+          "version": "1.0.0",
+          "updatedAt": 1793606400,
+          "hot": true,
+          "updateLog": "首次发布",
+          "quark": {
+            "url": "https://pan.quark.cn/s/替换为夸克分享ID",
+            "code": ""
+          },
+          "baidu": {
+            "url": "https://pan.baidu.com/s/替换为百度分享ID",
+            "openUrl": "https://pan.baidu.com/s/替换为百度分享ID?pwd=abcd",
+            "code": "abcd"
+          },
+          "xunlei": {
+            "url": "https://pan.xunlei.com/s/替换为迅雷分享ID?pwd=abcd#",
+            "code": ""
+          }
+        },
+        {
+          "id": "music002",
+          "name": "示例无损音乐",
+          "description": "无损音乐资源工具介绍。",
+          "keywords": "音乐 无损 音源",
+          "version": "2.1",
+          "updatedAt": 1793510000,
+          "hot": false,
+          "quark": {
+            "url": "https://pan.quark.cn/s/替换为第二个夸克ID",
+            "code": ""
+          },
+          "baidu": {
+            "url": "",
+            "code": ""
+          },
+          "xunlei": {
+            "url": "",
+            "code": ""
+          }
+        },
+        {
+          "id": "music003",
+          "name": "示例音乐下载器",
+          "description": "音乐下载工具介绍。",
+          "keywords": "音乐 下载",
+          "version": "1.5",
+          "updatedAt": 1793420000,
+          "hot": false,
+          "quark": {
+            "url": "",
+            "code": ""
+          },
+          "baidu": {
+            "url": "https://pan.baidu.com/s/替换为第三个百度ID",
+            "code": "xy88"
+          },
+          "xunlei": {
+            "url": "",
+            "code": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "audio",
+      "name": "听书",
+      "items": [
+        {
+          "id": "audio001",
+          "name": "示例听书软件",
+          "description": "听书、有声小说播放。",
+          "keywords": "听书 有声小说",
+          "version": "1.0",
+          "updatedAt": 1793600000,
+          "hot": true,
+          "quark": {
+            "url": "https://pan.quark.cn/s/替换为听书夸克ID",
+            "code": ""
+          },
+          "baidu": {
+            "url": "",
+            "code": ""
+          },
+          "xunlei": {
+            "url": "",
+            "code": ""
+          }
+        },
+        {
+          "id": "audio002",
+          "name": "示例有声书合集",
+          "description": "有声书资源合集介绍。",
+          "keywords": "有声书 小说 评书",
+          "version": "1.0",
+          "updatedAt": 1793300000,
+          "hot": false,
+          "quark": {
+            "url": "",
+            "code": ""
+          },
+          "baidu": {
+            "url": "https://pan.baidu.com/s/替换为听书百度ID",
+            "code": "a123"
+          },
+          "xunlei": {
+            "url": "",
+            "code": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "name": "影视",
+      "items": [
+        {
+          "id": "video001",
+          "name": "无间兄弟情（示例）",
+          "description": "影视资源介绍。请确认你有权分享该资源。",
+          "keywords": "无间兄弟情 影视 电影",
+          "version": "1.0",
+          "updatedAt": 1793606400,
+          "hot": true,
+          "quark": {
+            "url": "",
+            "code": ""
+          },
+          "baidu": {
+            "url": "https://pan.baidu.com/s/1LNWBFFM6ark9MhcZ2WntiQ",
+            "openUrl": "https://pan.baidu.com/s/1LNWBFFM6ark9MhcZ2WntiQ?pwd=v3s5",
+            "code": "v3s5"
+          },
+          "xunlei": {
+            "url": "https://pan.xunlei.com/s/VP5VqR__eaiJxSnastSTs8mmA1?pwd=cgxz#",
+            "code": ""
+          }
+        },
+        {
+          "id": "video002",
+          "name": "示例影视合集",
+          "description": "影视合集介绍。",
+          "keywords": "影视 电影 电视剧",
+          "version": "2.0",
+          "updatedAt": 1793500000,
+          "hot": false,
+          "quark": {
+            "url": "https://pan.quark.cn/s/替换为影视夸克ID",
+            "code": ""
+          },
+          "baidu": {
+            "url": "",
+            "code": ""
+          },
+          "xunlei": {
+            "url": "",
+            "code": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "name": "其他",
+      "items": [
+        {
+          "id": "other001",
+          "name": "示例工具箱",
+          "description": "日常实用工具介绍。",
+          "keywords": "工具 实用 软件",
+          "version": "1.0",
+          "updatedAt": 1793600000,
+          "hot": false,
+          "quark": {
+            "url": "",
+            "code": ""
+          },
+          "baidu": {
+            "url": "",
+            "code": ""
+          },
+          "xunlei": {
+            "url": "",
+            "code": ""
+          }
+        },
+        {
+          "id": "other002",
+          "name": "示例文件管理器",
+          "description": "文件管理工具介绍。",
+          "keywords": "文件 管理器",
+          "version": "1.2",
+          "updatedAt": 1793400000,
+          "hot": true,
+          "quark": {
+            "url": "",
+            "code": ""
+          },
+          "baidu": {
+            "url": "",
+            "code": ""
+          },
+          "xunlei": {
+            "url": "https://pan.xunlei.com/s/替换为工具迅雷ID?pwd=xy88#",
+            "code": ""
+          }
+        }
+      ]
+    }
+  ],
+  "notice": "欢迎使用小雨软件库，资源持续更新中。"
+}
