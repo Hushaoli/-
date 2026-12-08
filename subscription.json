@@ -1,0 +1,61 @@
+{
+  "format": "xy-native-adapter-subscription-v1",
+  "name": "外置 DEX 插件订阅",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "format": "xy-dex-plugin-v1",
+      "id": "ext.music.native",
+      "name": "网易云与波点音乐外置插件",
+      "version": "1.0.0",
+      "entryClass": "com.xy.plugin.music.MusicDexPlugin",
+      "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-music-native.xyp",
+      "sha256": "5db000e8d339c4816b1cc1b13bb25dae1c5a58e02fa8237456c7c70292e9c787",
+      "modules": [
+        "music"
+      ],
+      "config": {}
+    },
+    {
+      "format": "xy-dex-plugin-v1",
+      "id": "ext.fanqie",
+      "name": "番茄小说外置插件",
+      "version": "1.0.0",
+      "entryClass": "com.xy.plugin.fanqie.FanqieDexPlugin",
+      "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-fanqie.xyp",
+      "sha256": "e9bfa164281d269f8b82ff4c1c9bb4523821d73f8e6981bb370ac6e3d2834840",
+      "modules": [
+        "fanqie"
+      ],
+      "config": {}
+    },
+    {
+      "format": "xy-dex-plugin-v1",
+      "id": "ext.drama",
+      "name": "短剧与找剧外置插件",
+      "version": "1.0.0",
+      "entryClass": "com.xy.plugin.drama.DramaDexPlugin",
+      "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-drama.xyp",
+      "sha256": "096ba684869032d11f4546b9a6b84ef783290f2ed979834c8d6873bfa8143b4f",
+      "modules": [
+        "home",
+        "drama",
+        "find"
+      ],
+      "config": {}
+    },
+    {
+      "format": "xy-dex-plugin-v1",
+      "id": "ext.cinema",
+      "name": "网盘影视加速外置插件",
+      "version": "1.0.0",
+      "entryClass": "com.xy.plugin.cinema.CinemaDexPlugin",
+      "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-cinema.xyp",
+      "sha256": "b8ff77b9b4e9483e317ec74b4e5a33d9c1c961157c90e391422609ac1a3e4cbc",
+      "modules": [
+        "cinema"
+      ],
+      "config": {}
+    }
+  ]
+}
