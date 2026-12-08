@@ -1,16 +1,16 @@
 {
   "format": "xy-native-adapter-subscription-v1",
   "name": "外置 DEX 插件订阅",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "plugins": [
     {
       "format": "xy-dex-plugin-v1",
       "id": "ext.music.native",
       "name": "网易云与波点音乐外置插件",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "entryClass": "com.xy.plugin.music.MusicDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-music-native.xyp",
-      "sha256": "e67c4f2566f535e2c0fcab3e9acc243cb05acd895b189839182365044dc8f129",
+      "sha256": "7798d806b43d3591fe8b49dbdc4051556b15ac9f8cd6534d323a4973779407d9",
       "modules": [
         "music"
       ],
@@ -20,10 +20,10 @@
       "format": "xy-dex-plugin-v1",
       "id": "ext.fanqie",
       "name": "番茄小说外置插件",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "entryClass": "com.xy.plugin.fanqie.FanqieDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-fanqie.xyp",
-      "sha256": "a33238e8af963ca03427c5f608c3c9fb7536537da378672c1238c0aeae98a3cc",
+      "sha256": "eb8729ec37a4b62d0e23a8462cd053c5fc97d97d3ec1b064d662fa764e210e0b",
       "modules": [
         "fanqie"
       ],
@@ -33,10 +33,10 @@
       "format": "xy-dex-plugin-v1",
       "id": "ext.drama",
       "name": "短剧与找剧外置插件",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "entryClass": "com.xy.plugin.drama.DramaDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-drama.xyp",
-      "sha256": "fc267d6c93075ec6a9218efe4d6b5b25d5453570fc006ea6502ab4bccb32c717",
+      "sha256": "5c44b001608ea8a2c102f1eaf30b9293a9ac6f674959c3137fe5cc3a6f0491b8",
       "modules": [
         "home",
         "drama",
@@ -48,10 +48,10 @@
       "format": "xy-dex-plugin-v1",
       "id": "ext.cinema",
       "name": "网盘影视加速外置插件",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "entryClass": "com.xy.plugin.cinema.CinemaDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-cinema.xyp",
-      "sha256": "cf1a8b4b0f45d89381acb5d86ae6538ed060fe29e7cef8dd6968a39550e008bf",
+      "sha256": "50d2a05e9ec3c4c2b1890e20411e8b1b13643f7fb5d9b28adf306a7d41cdfbc9",
       "modules": [
         "cinema"
       ],
