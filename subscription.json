@@ -1,16 +1,16 @@
 {
   "format": "xy-native-adapter-subscription-v1",
   "name": "外置 DEX 插件订阅",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "plugins": [
     {
       "format": "xy-dex-plugin-v1",
       "id": "ext.music.native",
       "name": "网易云与波点音乐外置插件",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "entryClass": "com.xy.plugin.music.MusicDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-music-native.xyp",
-      "sha256": "7798d806b43d3591fe8b49dbdc4051556b15ac9f8cd6534d323a4973779407d9",
+      "sha256": "f1ba38cbbf15d732c47a526231258e5da7df02b7af8a3c8dab962f20d2cd9289",
       "modules": [
         "music"
       ],
@@ -23,7 +23,7 @@
       "version": "1.1.0",
       "entryClass": "com.xy.plugin.fanqie.FanqieDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-fanqie.xyp",
-      "sha256": "eb8729ec37a4b62d0e23a8462cd053c5fc97d97d3ec1b064d662fa764e210e0b",
+      "sha256": "02d875bdab13affaaf320e05d61685aa57b6bcd473678cdeeb0195ebf99e915b",
       "modules": [
         "fanqie"
       ],
@@ -36,7 +36,7 @@
       "version": "1.1.0",
       "entryClass": "com.xy.plugin.drama.DramaDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-drama.xyp",
-      "sha256": "5c44b001608ea8a2c102f1eaf30b9293a9ac6f674959c3137fe5cc3a6f0491b8",
+      "sha256": "43b0c3d8096d67db741a0211180c54c06e4f19940140227d1b3a6691dc6cf1b8",
       "modules": [
         "home",
         "drama",
@@ -51,7 +51,7 @@
       "version": "1.1.0",
       "entryClass": "com.xy.plugin.cinema.CinemaDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-cinema.xyp",
-      "sha256": "50d2a05e9ec3c4c2b1890e20411e8b1b13643f7fb5d9b28adf306a7d41cdfbc9",
+      "sha256": "08a1fbc6c3ae45720964acdf71f399608875aa3c37e2da71e95ca701431c6b6f",
       "modules": [
         "cinema"
       ],
