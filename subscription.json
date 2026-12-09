@@ -1,7 +1,7 @@
 {
   "format": "xy-native-adapter-subscription-v1",
   "name": "外置 DEX 插件订阅",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "plugins": [
     {
       "format": "xy-dex-plugin-v1",
@@ -10,7 +10,7 @@
       "version": "1.2.1",
       "entryClass": "com.xy.plugin.music.MusicDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-music-native.xyp",
-      "sha256": "03f88a1e17e560cf76f0a19fc5d184f4d2b4bcd647cfc788351a734e9ee64ec8",
+      "sha256": "2110c30c6efbbc482ad22dbcfa2c8d2a30b3cc7f13e236301c8d1b997087a6f8",
       "modules": [
         "music"
       ],
@@ -23,7 +23,7 @@
       "version": "1.1.1",
       "entryClass": "com.xy.plugin.fanqie.FanqieDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-fanqie.xyp",
-      "sha256": "136b6fb5a15bb1bf29a2d0000a46a492fa34217d5012c546a3066e57572a535d",
+      "sha256": "37c37a9fc635890bf6ffe70d644de0394db9e5d9fc401c8f20b463536290a7ed",
       "modules": [
         "fanqie"
       ],
@@ -33,10 +33,10 @@
       "format": "xy-dex-plugin-v1",
       "id": "ext.drama",
       "name": "短剧与找剧外置插件",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "entryClass": "com.xy.plugin.drama.DramaDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-drama.xyp",
-      "sha256": "2add121507087bac3c78d9a41d33684322a5befb9f271357a8929b20b4d9f6d6",
+      "sha256": "eeadfc656cc02a9993e4c5bf2109abc38316cd0ffcb125f1d098fd628ac146e8",
       "modules": [
         "home",
         "drama",
@@ -48,10 +48,10 @@
       "format": "xy-dex-plugin-v1",
       "id": "ext.cinema",
       "name": "网盘影视加速外置插件",
-      "version": "1.1.0",
+      "version": "1.3.0",
       "entryClass": "com.xy.plugin.cinema.CinemaDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-cinema.xyp",
-      "sha256": "be575904edb2c720c6152e8a92587ab6e03901127d5596399f81ad685a416468",
+      "sha256": "83c65c49fca0d874c2a11f10f9ab2ba22645e3b72be02f469516163f369018a5",
       "modules": [
         "cinema"
       ],
