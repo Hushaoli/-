@@ -1,16 +1,16 @@
 {
   "format": "xy-native-adapter-subscription-v1",
   "name": "外置 DEX 插件订阅",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "plugins": [
     {
       "format": "xy-dex-plugin-v1",
       "id": "ext.music.native",
       "name": "网易云与波点音乐外置插件",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "entryClass": "com.xy.plugin.music.MusicDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-music-native.xyp",
-      "sha256": "f1ba38cbbf15d732c47a526231258e5da7df02b7af8a3c8dab962f20d2cd9289",
+      "sha256": "03f88a1e17e560cf76f0a19fc5d184f4d2b4bcd647cfc788351a734e9ee64ec8",
       "modules": [
         "music"
       ],
@@ -20,10 +20,10 @@
       "format": "xy-dex-plugin-v1",
       "id": "ext.fanqie",
       "name": "番茄小说外置插件",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "entryClass": "com.xy.plugin.fanqie.FanqieDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-fanqie.xyp",
-      "sha256": "02d875bdab13affaaf320e05d61685aa57b6bcd473678cdeeb0195ebf99e915b",
+      "sha256": "136b6fb5a15bb1bf29a2d0000a46a492fa34217d5012c546a3066e57572a535d",
       "modules": [
         "fanqie"
       ],
@@ -36,7 +36,7 @@
       "version": "1.1.0",
       "entryClass": "com.xy.plugin.drama.DramaDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-drama.xyp",
-      "sha256": "43b0c3d8096d67db741a0211180c54c06e4f19940140227d1b3a6691dc6cf1b8",
+      "sha256": "2add121507087bac3c78d9a41d33684322a5befb9f271357a8929b20b4d9f6d6",
       "modules": [
         "home",
         "drama",
@@ -51,7 +51,7 @@
       "version": "1.1.0",
       "entryClass": "com.xy.plugin.cinema.CinemaDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-cinema.xyp",
-      "sha256": "08a1fbc6c3ae45720964acdf71f399608875aa3c37e2da71e95ca701431c6b6f",
+      "sha256": "be575904edb2c720c6152e8a92587ab6e03901127d5596399f81ad685a416468",
       "modules": [
         "cinema"
       ],
