@@ -1,7 +1,7 @@
 {
   "format": "xy-native-adapter-subscription-v1",
   "name": "外置 DEX 插件订阅",
-  "version": "1.3.0",
+  "version": "1.4.1",
   "plugins": [
     {
       "format": "xy-dex-plugin-v1",
@@ -10,7 +10,7 @@
       "version": "1.2.1",
       "entryClass": "com.xy.plugin.music.MusicDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-music-native.xyp",
-      "sha256": "2110c30c6efbbc482ad22dbcfa2c8d2a30b3cc7f13e236301c8d1b997087a6f8",
+      "sha256": "b4ee611b9f49287809634651b407bd174dd95853ed8be6e2dac1db4de173f0be",
       "modules": [
         "music"
       ],
@@ -23,7 +23,7 @@
       "version": "1.1.1",
       "entryClass": "com.xy.plugin.fanqie.FanqieDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-fanqie.xyp",
-      "sha256": "37c37a9fc635890bf6ffe70d644de0394db9e5d9fc401c8f20b463536290a7ed",
+      "sha256": "37259a5bf03c2d57cff9486233a4d9d7c90bbbfd0f4a67eddef13d6d4fc9ac50",
       "modules": [
         "fanqie"
       ],
@@ -36,7 +36,7 @@
       "version": "1.1.1",
       "entryClass": "com.xy.plugin.drama.DramaDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-drama.xyp",
-      "sha256": "eeadfc656cc02a9993e4c5bf2109abc38316cd0ffcb125f1d098fd628ac146e8",
+      "sha256": "8a6e062380c891b0e5dd279afea8fa09794cff9e36c22041553f88a14c423c07",
       "modules": [
         "home",
         "drama",
@@ -48,10 +48,10 @@
       "format": "xy-dex-plugin-v1",
       "id": "ext.cinema",
       "name": "网盘影视加速外置插件",
-      "version": "1.3.0",
+      "version": "1.4.1",
       "entryClass": "com.xy.plugin.cinema.CinemaDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-cinema.xyp",
-      "sha256": "83c65c49fca0d874c2a11f10f9ab2ba22645e3b72be02f469516163f369018a5",
+      "sha256": "673454029809686799ea04aaf3843c1181a6440b154cb9edc66742568de40817",
       "modules": [
         "cinema"
       ],
