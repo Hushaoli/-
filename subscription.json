@@ -10,7 +10,7 @@
       "version": "1.2.2",
       "entryClass": "com.xy.plugin.music.MusicDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-music-native.xyp",
-      "sha256": "764bb7c4321c891cfdb262c8328597acafebaeba5c2dcfd8fb591cf7e674319e",
+      "sha256": "6827fe778a0710a6b41196b96972cf0ecea91bcbc8da9d3f14b7c5a84a67335b",
       "modules": [
         "music"
       ],
@@ -23,7 +23,7 @@
       "version": "1.1.1",
       "entryClass": "com.xy.plugin.fanqie.FanqieDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-fanqie.xyp",
-      "sha256": "bfff33bce1bc70aec86f2cca303f9b06826e6bb998035ad68e0d447ae3ccb860",
+      "sha256": "6f734b38614ac97b546813e93879e4b4ba80b81dcdd6840d2c7b63f1ef0315aa",
       "modules": [
         "fanqie"
       ],
@@ -36,7 +36,7 @@
       "version": "1.1.1",
       "entryClass": "com.xy.plugin.drama.DramaDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-drama.xyp",
-      "sha256": "de2ee054d05a73fbce541fe6bbf89272af1f0bbf7b4956ce727b3d7690eddda4",
+      "sha256": "542e473c3e214715a898dc83631357eeb0b5c49c4620cd80bb7ec81743a3290d",
       "modules": [
         "home",
         "drama",
@@ -48,10 +48,10 @@
       "format": "xy-dex-plugin-v1",
       "id": "ext.cinema",
       "name": "网盘影视加速外置插件",
-      "version": "1.5.16",
+      "version": "1.5.17",
       "entryClass": "com.xy.plugin.cinema.CinemaDexPlugin",
       "dexUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/xy-cinema.xyp",
-      "sha256": "eeb9bd1829f29933a5155e58cfac4ebcae1c57f306f53ec21012e82962d7ac3f",
+      "sha256": "4d15bf7cf5aec0f8b9da37cf277acd980b5f682841d4ca420e33429369a6dbb0",
       "modules": [
         "cinema"
       ],
