@@ -1,0 +1,62 @@
+{
+  "platform": "android",
+  "format": "xy-native-adapter-subscription-v1",
+  "name": "外置 DEX 插件订阅",
+  "version": "1.5.15",
+  "plugins": [
+    {
+      "format": "xy-dex-plugin-v1",
+      "id": "ext.music.native",
+      "name": "网易云与波点音乐外置插件",
+      "version": "1.2.2",
+      "entryClass": "com.xy.plugin.music.MusicDexPlugin",
+      "dexUrl": "https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/android/build-49287342204-1/xy-music-native.xyp",
+      "sha256": "f895b6636341aceb25a09de923751f20976714f7f7aab8034c4b57d1f003fe01",
+      "modules": [
+        "music"
+      ],
+      "config": {}
+    },
+    {
+      "format": "xy-dex-plugin-v1",
+      "id": "ext.fanqie",
+      "name": "番茄小说外置插件",
+      "version": "1.1.1",
+      "entryClass": "com.xy.plugin.fanqie.FanqieDexPlugin",
+      "dexUrl": "https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/android/build-49287342204-1/xy-fanqie.xyp",
+      "sha256": "14c4b89dc4f9ebc4c91e7833a15a53048534a0829fb28da4854d0a43057377f7",
+      "modules": [
+        "fanqie"
+      ],
+      "config": {}
+    },
+    {
+      "format": "xy-dex-plugin-v1",
+      "id": "ext.drama",
+      "name": "短剧与找剧外置插件",
+      "version": "1.1.1",
+      "entryClass": "com.xy.plugin.drama.DramaDexPlugin",
+      "dexUrl": "https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/android/build-49287342204-1/xy-drama.xyp",
+      "sha256": "fc811ba3ac120506cb12b115d4d502d2a8e1d8475e12e9266a19a75ef1317f46",
+      "modules": [
+        "home",
+        "drama",
+        "find"
+      ],
+      "config": {}
+    },
+    {
+      "format": "xy-dex-plugin-v1",
+      "id": "ext.cinema",
+      "name": "网盘影视加速外置插件",
+      "version": "1.5.27",
+      "entryClass": "com.xy.plugin.cinema.CinemaDexPlugin",
+      "dexUrl": "https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/android/build-49287342204-1/xy-cinema.xyp",
+      "sha256": "52acbc2711497ab33b528a50dc4fdb679e099bf8bc5d4da34fe4d8f9ad8fca36",
+      "modules": [
+        "cinema"
+      ],
+      "config": {}
+    }
+  ]
+}

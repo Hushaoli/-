@@ -1,0 +1,6 @@
+{
+  "xy_plugins": {
+    "android": "https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/android/subscription.json",
+    "ios": "https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/ios/xy-v59-plugins.json"
+  }
+}
