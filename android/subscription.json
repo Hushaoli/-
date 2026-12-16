@@ -10,8 +10,8 @@
       "name": "网易云与波点音乐外置插件",
       "version": "1.2.2",
       "entryClass": "com.xy.plugin.music.MusicDexPlugin",
-      "dexUrl": "https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/android/build-49697682118-1/xy-music-native.xyp",
-      "sha256": "7bdd066bdebdfb777bebd6dc543979f152ff43494994d3f973a1fede9cd8e606",
+      "dexUrl": "https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/android/build-49714679100-1/xy-music-native.xyp",
+      "sha256": "f0d06bd31623929931d51623a7148001fc57d058c1b7669d90dbcac906263e51",
       "modules": [
         "music"
       ],
@@ -23,8 +23,8 @@
       "name": "番茄小说外置插件",
       "version": "1.1.1",
       "entryClass": "com.xy.plugin.fanqie.FanqieDexPlugin",
-      "dexUrl": "https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/android/build-49697682118-1/xy-fanqie.xyp",
-      "sha256": "ced5b9a54dc8e11ba71aace3552e3cb884596b8d58c4786ee6d9f304c733e6ac",
+      "dexUrl": "https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/android/build-49714679100-1/xy-fanqie.xyp",
+      "sha256": "25c2e39afa9e7cac1374b6fd14a7b4812df9bce20d3aeee3c1e060e3d0ff1752",
       "modules": [
         "fanqie"
       ],
@@ -36,8 +36,8 @@
       "name": "短剧与找剧外置插件",
       "version": "1.1.1",
       "entryClass": "com.xy.plugin.drama.DramaDexPlugin",
-      "dexUrl": "https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/android/build-49697682118-1/xy-drama.xyp",
-      "sha256": "1227ba37329499e1a168b45db0470dfce5fbc0a915d7010555cbe9033f73dd94",
+      "dexUrl": "https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/android/build-49714679100-1/xy-drama.xyp",
+      "sha256": "ae2a56af9345d0dfc5a9a7b2b966ba1fb9325be7c002a654d978c0fa8dd54ee8",
       "modules": [
         "home",
         "drama",
@@ -51,8 +51,8 @@
       "name": "网盘影视加速外置插件",
       "version": "1.5.27",
       "entryClass": "com.xy.plugin.cinema.CinemaDexPlugin",
-      "dexUrl": "https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/android/build-49697682118-1/xy-cinema.xyp",
-      "sha256": "19a489ae5a3f7ec3498c990b44d519501ec20e9c17310da35da533eb7a862b01",
+      "dexUrl": "https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/android/build-49714679100-1/xy-cinema.xyp",
+      "sha256": "af4f43cd5be75832fa229d2b4d52fb477d0ab94a74674ee3dba5deb048e11984",
       "modules": [
         "cinema"
       ],
