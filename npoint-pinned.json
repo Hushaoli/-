@@ -2,7 +2,7 @@
   "xy_plugins": {
     "android": {
       "url": "https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/android/subscription.json",
-      "sha256": "eb1f20783e4f5198c5538a6745736e9afa3696a3ce71ae7a219474f4796826f8"
+      "sha256": "f9d310122bb710a97402aac76deb05f587a688846a0d8db353f05ef233b45e73"
     },
     "ios": {
       "url": "https://raw.githubusercontent.com/Hushaoli/-/docker-pull-juejijianghu/tgsou-golatest/ios/xy-v59-plugins.json",
